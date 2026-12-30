@@ -1,6 +1,6 @@
 # Portfólio
 
-Site com meus projetos de finanças, risco e econometria, montado como um home broker. É uma página estática, sem etapa de build.
+Site com meus projetos de finanças, risco e econometria, montado como um home broker: **[diogo-domingos.vercel.app](https://diogo-domingos.vercel.app)**. É uma página estática, sem etapa de build.
 
 ![Janela do site com a lista de projetos e o gráfico de velas](img/previa.jpg)
 
