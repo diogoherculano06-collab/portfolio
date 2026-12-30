@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diogo Domingos</title>
+  <meta name="description" content="Projetos de Diogo Domingos, estudante de Economia na FGV EESP, em um painel no estilo home broker: jogo de mercado, estratégia de momentum, risco, econometria e flashcards.">
+  <meta name="author" content="Diogo Domingos">
+  <meta name="theme-color" content="#113a4b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Diogo Domingos">
+  <meta property="og:description" content="Economia na FGV EESP. Projetos de finanças, risco e econometria em um painel no estilo home broker.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23113a4b'/%3E%3Cpath d='M11 5v22M21 4v21' stroke='%23eaf0f2' stroke-width='2'/%3E%3Crect x='7.5' y='10' width='7' height='11' fill='%2345c98a'/%3E%3Crect x='17.5' y='8' width='7' height='12' fill='%23e5635f'/%3E%3C/svg%3E">
+  <link rel="preload" href="fontes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilo.css">
+  <script type="module" src="painel.js"></script>
+</head>
+<body>
+
+<div class="janela">
+  <div class="barra" aria-hidden="true"><i></i><i></i><i></i><span>Projetos</span></div>
+
+  <header class="topo">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7"/><path d="M11 5v22M21 4v21"/><rect class="v" x="7.5" y="10" width="7" height="11"/><rect class="r" x="17.5" y="8" width="7" height="12"/></svg>
+    <h1>Diogo Domingos</h1>
+    <p>Economia, FGV EESP</p>
+    <nav aria-label="Contato rápido">
+      <span id="hora"></span>
+      <a href="curriculo-diogo-domingos.pdf">Currículo</a>
+      <a href="https://www.linkedin.com/in/diogo-domingos-a644b5325/">LinkedIn</a>
+      <a href="https://github.com/diogoherculano06-collab">GitHub</a>
+      <a class="ativo" href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <div class="fita" role="group" aria-label="Retornos históricos de alguns trimestres do jogo">
+    <b class="selo">Trimestres históricos</b>
+    <div class="trilho"><ul>
+      <li><b>IBOV</b> set–nov/08 <span class="cai">▼ 34,3%</span></li>
+      <li><b>DÓLAR</b> set–nov/08 <span class="sobe">▲ 42,8%</span></li>
+      <li><b>DÓLAR</b> jan–mar/99 <span class="sobe">▲ 42,5%</span></li>
+      <li><b>IBOV</b> ago–out/98 <span class="cai">▼ 34,2%</span></li>
+      <li><b>IBOV</b> fev–abr/20 <span class="cai">▼ 29,2%</span></li>
+      <li><b>BRENT</b> fev–abr/20 <span class="cai">▼ 63,3%</span></li>
+      <li><b>OURO</b> fev–abr/20 <span class="sobe">▲ 37,1%</span></li>
+      <li><b>IBOV</b> mar–mai/09 <span class="sobe">▲ 39,3%</span></li>
+      <li><b>DÓLAR</b> jul–set/02 <span class="sobe">▲ 36,9%</span></li>
+      <li><b>DÓLAR</b> jul–set/15 <span class="sobe">▲ 28,1%</span></li>
+      <li><b>IBOV</b> fev–abr/16 <span class="sobe">▲ 33,4%</span></li>
+      <li><b>IBOV</b> jan–mar/95 <span class="cai">▼ 31,6%</span></li>
+      <li><b>OURO</b> jul–set/11 <span class="sobe">▲ 37,7%</span></li>
+      <li><b>BRENT</b> nov–jan/15 <span class="cai">▼ 40,5%</span></li>
+      <li><b>BRENT</b> mar–mai/26 <span class="sobe">▲ 48,4%</span></li>
+      <li><b>IBOV</b> nov–jan/26 <span class="sobe">▲ 21,3%</span></li>
+    </ul></div>
+  </div>
+
+  <dl class="placar">
+    <div><dt>Estratégia de momentum</dt><dd class="sobe">+19,5% a.a.</dd><dd>fora da amostra, 84 meses</dd></div>
+    <div><dt>Sharpe sobre o CDI</dt><dd>0,87</dd><dd>intervalo de 0,07 a 1,67</dd></div>
+    <div><dt>Eventos no jogo</dt><dd>62</dd><dd>trimestres desde 1929</dd></div>
+    <div><dt>Rodadas conferidas</dt><dd>24 de 24</dd><dd>JavaScript contra Python</dd></div>
+    <div><dt>Idiomas</dt><dd>PT, EN, ES</dd><dd>espanhol com SIELE B2</dd></div>
+    <div><dt>Formatura</dt><dd>dez/2027</dd><dd>Economia, FGV EESP</dd></div>
+  </dl>
+
+  <main class="grade">
+
+    <section class="painel solto esq" id="projetos">
+      <h2><b>A</b>Projetos<em>códigos inventados</em></h2>
+      <table class="lista">
+        <thead class="so-leitor"><tr><th>Painel</th><th>Código</th><th>Projeto</th><th>Situação</th></tr></thead>
+        <tbody>
+          <tr><td><b>B</b></td><td>BCDI11</td><td><a href="#bata-o-cdi">Bata o CDI</a><small>jogo</small></td><td><span class="tag verde">No ar</span></td></tr>
+          <tr><td><b>D</b></td><td>WMLB3</td><td><a href="#momentum">Momentum na B3</a><small>estratégia</small></td><td><span class="tag azul">Concluído</span></td></tr>
+          <tr><td><b>F</b></td><td>VOLP4</td><td><a href="#volatilidade">Volatilidade e risco</a><small>modelos</small></td><td><span class="tag azul">Concluído</span></td></tr>
+          <tr><td><b>G</b></td><td>FLSH3</td><td><a href="#flashcards">Flashcards</a><small>aplicativo</small></td><td><span class="tag verde">No ar</span></td></tr>
+          <tr><td><b>H</b></td><td>DVDA3</td><td><a href="#estrutura-de-capital">Estrutura de capital</a><small>econometria</small></td><td><span class="tag azul">Concluído</span></td></tr>
+          <tr><td><b>I</b></td><td>CLON11</td><td><a href="#clone">Clone de multimercado</a><small>fundos</small></td><td><span class="tag amarela">Em obra</span></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="painel" id="bata-o-cdi">
+      <h2><b>B</b>Bata o CDI<em>62 trimestres da história em velas</em></h2>
+      <div class="classes" role="radiogroup" aria-label="Classe de ativo no gráfico">
+        <label><input type="radio" name="classe" value="1" checked>Bolsa</label>
+        <label><input type="radio" name="classe" value="2">Dólar</label>
+        <label><input type="radio" name="classe" value="3">Ouro</label>
+        <label><input type="radio" name="classe" value="4">Petróleo</label>
+        <output id="achado"></output>
+      </div>
+      <p id="leitura" aria-live="polite"></p>
+      <div class="velas">
+        <input id="cursor" class="so-leitor" type="range" min="0" max="61" value="21" aria-label="Trimestre no gráfico">
+        <svg id="grafico" aria-hidden="true"></svg>
+      </div>
+      <p class="fonte">Cada vela é um trimestre: abre em zero e fecha no retorno acumulado em reais. Traço azul: CDI do trimestre. Triângulo: crise. Em 1929, 1973 e 1987, a bolsa é o S&amp;P 500. Fontes: Banco Central, Mais Retorno, Banco Mundial, EIA e Robert Shiller.</p>
+      <div class="texto">
+        <p>Transformei esses trimestres em um roguelike. Você capta dinheiro pagando CDI + spread, monta a carteira sem saber qual cenário vem e tenta sobreviver a 12 trimestres. Quanto maior o spread, mais difícil: a CDI + 8%, quem fica parado no caixa quebra sempre.</p>
+        <p class="acoes"><a class="botao azul" href="https://bata-o-cdi.vercel.app">Jogar</a><a class="botao" href="https://github.com/diogoherculano06-collab/bata-o-cdi">Ver o código</a></p>
+      </div>
+    </section>
+
+    <section class="painel" id="linha-do-tempo">
+      <h2><b>C</b>Linha do tempo<em>mais novo primeiro</em></h2>
+      <ol class="tempo">
+        <li><time>dez/27</time><span>Formatura prevista</span></li>
+        <li class="verde"><time>dez/26</time><span>Bata o CDI vira roguelike com crises reais</span></li>
+        <li class="azul"><time>nov/26</time><span>Trabalho de estrutura de capital</span></li>
+        <li class="verde"><time>nov/26</time><span>Flashcards de entrevista no ar</span></li>
+        <li class="azul"><time>set/26</time><span>Estratégia de momentum apresentada</span></li>
+        <li class="azul"><time>ago/26</time><span>Volatilidade da PETR4, VaR e Expected Shortfall</span></li>
+        <li><time>jan/24</time><span>Começo em Economia na FGV EESP</span></li>
+      </ol>
+    </section>
+
+    <section class="painel" id="momentum">
+      <h2><b>D</b>Momentum na B3<em>fev/2018 a jan/2025</em></h2>
+      <div class="dupla">
+        <div class="texto">
+          <p>Compra as ações que mais subiram em 12 meses e vende as que mais caíram. Um GARCH ajusta a exposição todo mês para mirar 12% de volatilidade, e um detector de pânico troca o momentum por pares cointegrados.</p>
+          <table class="dados">
+            <thead><tr><th>Fator</th><th>Efeito</th><th>Significativo</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Momentum</th><td>0,48</td><td class="sobe">sim</td></tr>
+              <tr><th scope="row">Mercado</th><td>−0,07</td><td>não</td></tr>
+              <tr><th scope="row">Alfa ao mês</th><td>0,20%</td><td>não</td></tr>
+            </tbody>
+          </table>
+          <p>Pela regressão de Carhart, o retorno é prêmio de momentum, com risco controlado.</p>
+          <p class="fonte">Trabalho em grupo de cinco na FGV EESP, em R, com dados da Economatica e do NEFIN.</p>
+        </div>
+        <div>
+          <div class="barras">
+            <p><i class="ponto azul"></i>Estratégia<b>R$&nbsp;348,50</b><span class="azul" style="--v: 100%"></span></p>
+            <p><i class="ponto"></i>CDI<b>R$&nbsp;171,20</b><span style="--v: 49.1%"></span></p>
+          </div>
+          <p class="fonte">Quanto viraram R$ 100 fora da amostra.</p>
+          <table class="dados">
+            <thead><tr><th>Controle de risco</th><th>Sem</th><th>Com</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Volatilidade</th><td>27,9%</td><td class="sobe">12,6%</td></tr>
+              <tr><th scope="row">Maior queda</th><td>−21,5%</td><td class="sobe">−11,3%</td></tr>
+              <tr><th scope="row">Pior mês</th><td>−18,4%</td><td class="sobe">−10,1%</td></tr>
+              <tr><th scope="row">Sharpe</th><td>1,26</td><td class="cai">1,14</td></tr>
+            </tbody>
+          </table>
+          <p class="fonte">Mesma carteira, antes de custos.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="painel solto dir" id="crises">
+      <h2><b>E</b>Mapa das crises<em>retorno no trimestre, em&nbsp;%</em></h2>
+      <p class="achado">Em 19 crises desde 1995, a bolsa só bateu o CDI em uma. O dólar bateu em 13, e o ouro também.</p>
+      <table class="calor">
+        <thead><tr><th>Crise</th><th>Bolsa</th><th>Dólar</th><th>IMA-B</th><th>Ouro</th><th>Brent</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><small>2008</small> Crise imobiliária</th><td class="cai" style="--f: 53%">−34,3</td><td class="sobe" style="--f: 62%">+42,8</td><td class="cai" style="--f: 13%">−2,3</td><td class="sobe" style="--f: 47%">+29,5</td><td class="cai" style="--f: 52%">−33,9</td></tr>
+          <tr><th scope="row"><small>2011</small> EUA sem o AAA</th><td class="cai" style="--f: 30%">−16,2</td><td class="sobe" style="--f: 33%">+18,8</td><td class="sobe" style="--f: 19%">+6,8</td><td class="sobe" style="--f: 57%">+37,7</td><td class="sobe" style="--f: 32%">+17,7</td></tr>
+          <tr><th scope="row"><small>2013</small> Aviso do Fed</th><td class="cai" style="--f: 27%">−13,7</td><td class="sobe" style="--f: 28%">+14,4</td><td class="cai" style="--f: 17%">−6,0</td><td class="cai" style="--f: 11%">−1,1</td><td class="sobe" style="--f: 36%">+20,8</td></tr>
+          <tr><th scope="row"><small>2014</small> Petróleo em queda</th><td class="cai" style="--f: 28%">−14,1</td><td class="sobe" style="--f: 21%">+8,9</td><td class="sobe" style="--f: 14%">+3,3</td><td class="sobe" style="--f: 24%">+11,5</td><td class="cai" style="--f: 61%">−40,5</td></tr>
+          <tr><th scope="row"><small>2015</small> Grau especulativo</th><td class="cai" style="--f: 29%">−15,1</td><td class="sobe" style="--f: 45%">+28,1</td><td class="cai" style="--f: 16%">−4,5</td><td class="sobe" style="--f: 37%">+21,9</td><td class="cai" style="--f: 11%">−0,8</td></tr>
+          <tr><th scope="row"><small>2020</small> Pandemia</th><td class="cai" style="--f: 47%">−29,2</td><td class="sobe" style="--f: 44%">+27,1</td><td class="cai" style="--f: 17%">−5,3</td><td class="sobe" style="--f: 56%">+37,1</td><td class="cai" style="--f: 62%">−63,3</td></tr>
+          <tr><th scope="row"><small>2022</small> Alta de juros do Fed</th><td class="cai" style="--f: 32%">−17,9</td><td class="sobe" style="--f: 23%">+10,6</td><td class="sobe" style="--f: 12%">+1,4</td><td class="sobe" style="--f: 15%">+4,3</td><td class="sobe" style="--f: 30%">+15,7</td></tr>
+          <tr><th scope="row"><small>2026</small> Crise do petróleo</th><td class="cai" style="--f: 20%">−7,9</td><td class="cai" style="--f: 12%">−1,8</td><td class="sobe" style="--f: 13%">+2,3</td><td class="cai" style="--f: 23%">−10,3</td><td class="sobe" style="--f: 62%">+48,4</td></tr>
+        </tbody>
+      </table>
+      <p class="fonte">Oito das crises do jogo. Ouro e petróleo em reais, por média mensal.</p>
+    </section>
+
+    <section class="painel" id="volatilidade">
+      <h2><b>F</b>Volatilidade e risco<em>PETR4</em></h2>
+      <div class="texto">
+        <p>Quanto a PETR4 vai oscilar amanhã? Comparei o <span class="junto">HAR-RV</span>, que olha três prazos, com um GARCH(1,1) nos retornos diários.</p>
+      </div>
+      <div class="har" role="img" aria-label="O HAR-RV usa a volatilidade realizada de ontem, dos últimos 5 dias e dos últimos 22 dias.">
+        <p>Ontem<span style="--n: 1"></span></p>
+        <p>Semana<span style="--n: 5"></span></p>
+        <p>Mês<span style="--n: 22"></span></p>
+      </div>
+      <div class="texto">
+        <p>Também calculei VaR e Expected Shortfall a 99% da estratégia de momentum, pelos métodos histórico, normal e GARCH-t, e testei os três com Kupiec e Christoffersen.</p>
+        <p class="fonte">R e DuckDB, a partir de cada negócio do pregão, em janelas de 5 minutos.</p>
+      </div>
+    </section>
+
+    <section class="painel" id="flashcards">
+      <h2><b>G</b>Flashcards<em>três cartões de exemplo</em></h2>
+      <div class="cartao">
+        <p id="pergunta">A depreciação sobe R$ 10. O que acontece com o caixa?</p>
+        <p id="resposta" hidden>Sobe R$ 3,40. Com imposto de 34%, o lucro cai R$ 6,60, e os R$ 10 voltam porque não saíram do caixa.</p>
+        <p class="acoes"><button class="botao azul" id="vira">Ver resposta</button><button class="botao" id="proximo">Próximo</button></p>
+      </div>
+      <div class="texto">
+        <p>Aplicativo para treinar perguntas de investment banking no celular, mesmo sem sinal. A repetição espaçada decide quando cada pergunta volta, e o progresso sincroniza entre aparelhos.</p>
+        <p class="fonte">PWA em JavaScript puro, com Supabase. O baralho é privado, então o aplicativo pede login. <a href="https://github.com/diogoherculano06-collab/flashcards-ib">Ver o código</a></p>
+      </div>
+    </section>
+
+    <section class="painel" id="estrutura-de-capital">
+      <h2><b>H</b>Estrutura de capital<em>dívida prevista</em></h2>
+      <div class="texto">
+        <p>Empresa mais lucrativa deve mais ou deve menos? As duas teorias clássicas discordam.</p>
+      </div>
+      <table class="dados sinais">
+        <thead><tr><th>Quando sobe</th><th>Trade-off</th><th>Pecking order</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Rentabilidade</th><td class="sobe">▲ mais</td><td class="cai">▼ menos</td></tr>
+          <tr><th scope="row">Crescimento</th><td class="cai">▼ menos</td><td class="sobe">▲ mais</td></tr>
+          <tr><th scope="row">Tamanho</th><td class="sobe">▲ mais</td><td>ambíguo</td></tr>
+          <tr><th scope="row">Tangibilidade</th><td class="sobe">▲ mais</td><td>ambíguo</td></tr>
+        </tbody>
+      </table>
+      <div class="texto">
+        <p>Testamos com os balanços que as companhias abertas entregam à CVM, em uma regressão de cross-section com regressores defasados e erros robustos.</p>
+        <p class="fonte">Trabalho de Econometria I, em dupla, na FGV EESP.</p>
+      </div>
+    </section>
+
+    <section class="painel solto esq" id="clone">
+      <h2><b>I</b>Clone de multimercado<em>em obra</em></h2>
+      <div class="dupla">
+        <div class="texto">
+          <p>Dá para copiar um multimercado caro com cinco fundos de índice baratos? Os pesos saem de uma regressão com restrições, em janelas de 24 meses, e a cópia só é avaliada em meses que o modelo não viu.</p>
+          <p class="acoes"><a class="botao" href="https://github.com/diogoherculano06-collab/bata-o-cdi/tree/main/clone">Ver o código</a></p>
+        </div>
+        <table class="dados">
+          <thead><tr><th>Carteira da cópia</th><th>Peso</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">CDI</th><td>a estimar</td></tr>
+            <tr><th scope="row">Ibovespa</th><td>a estimar</td></tr>
+            <tr><th scope="row">Dólar</th><td>a estimar</td></tr>
+            <tr><th scope="row">S&amp;P 500</th><td>a estimar</td></tr>
+            <tr><th scope="row">IMA-B</th><td>a estimar</td></tr>
+            <tr class="total"><th scope="row">Soma, sem peso negativo</th><td>100%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="painel" id="contato">
+      <h2><b>J</b>Boleta de contato<em>vai direto para o meu e-mail</em></h2>
+      <form class="boleta">
+        <div class="classes" role="radiogroup" aria-label="Motivo do contato">
+          <label><input type="radio" name="motivo" value="Vaga de estágio" checked>Estágio</label>
+          <label><input type="radio" name="motivo" value="Projeto">Projeto</label>
+          <label><input type="radio" name="motivo" value="Conversa">Conversa</label>
+        </div>
+        <dl>
+          <div><dt>Para</dt><dd><a href="mailto:diogoherculano06@gmail.com">diogoherculano06@gmail.com</a></dd></div>
+          <div><dt>Assunto</dt><dd id="assunto">Vaga de estágio, pelo seu site</dd></div>
+          <div><dt>Perfil</dt><dd><a href="https://www.linkedin.com/in/diogo-domingos-a644b5325/">LinkedIn</a></dd></div>
+          <div><dt>Código</dt><dd><a href="https://github.com/diogoherculano06-collab">GitHub</a></dd></div>
+        </dl>
+        <p class="acoes"><a class="botao azul" id="escreve" href="mailto:diogoherculano06@gmail.com?subject=Vaga%20de%20est%C3%A1gio%2C%20pelo%20seu%20site">Escrever e-mail</a><a class="botao verde" href="curriculo-diogo-domingos.pdf">Abrir currículo</a></p>
+      </form>
+    </section>
+
+  </main>
+</div>
+
+<footer>Diogo Domingos, São Paulo, 2026. Os códigos dos projetos são inventados e nada aqui é recomendação de investimento.</footer>
+</body>
+</html>
