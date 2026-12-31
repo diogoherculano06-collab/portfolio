@@ -132,7 +132,7 @@ th, td { padding: 8px 13px; text-align: left; }
 #clone .total :is(th, td) { color: var(--tinta); }
 
 /* B: gráfico de velas */
-#bata-o-cdi { grid-column: span 8; grid-row: span 2; display: flex; flex-direction: column; }
+#chamada-de-margem { grid-column: span 8; grid-row: span 2; display: flex; flex-direction: column; }
 .classes { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; padding: 11px 13px 0; }
 .classes label { position: relative; padding: 6px 13px; border: 1px solid #2b3d47; border-radius: 6px; font-size: 14px; font-stretch: 100%; font-weight: 600; cursor: pointer; }
 .classes label:has(:checked) { border-color: var(--petroleo); background: #17506a; }
@@ -146,7 +146,7 @@ th, td { padding: 8px 13px; text-align: left; }
 .velas { position: relative; flex: 1; min-height: 270px; margin: 4px 6px 0; cursor: crosshair; touch-action: pan-y; }
 .velas:has(:focus-visible) { outline: 2px solid var(--amarelo); }
 #grafico { position: absolute; inset: 0; width: 100%; height: 100%; }
-#bata-o-cdi .texto { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 20px; align-items: center; border-top: 1px solid var(--linha); }
+#chamada-de-margem .texto { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 20px; align-items: center; border-top: 1px solid var(--linha); }
 
 /* C: linha do tempo */
 .tempo { padding: 5px 0; }
@@ -217,8 +217,8 @@ footer { max-width: 1180px; margin: 26px auto 40px; padding-inline: 20px; color:
 @media (max-width: 1040px) {
   .placar { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .painel { grid-column: span 6; }
-  #bata-o-cdi, #momentum, #crises, #clone, #contato { grid-column: 1 / -1; grid-row: auto; }
-  #bata-o-cdi { order: -1; }
+  #chamada-de-margem, #momentum, #crises, #clone, #contato { grid-column: 1 / -1; grid-row: auto; }
+  #chamada-de-margem { order: -1; }
   #volatilidade { grid-column: 1 / -1; }
 }
 @media (max-width: 699px) {
@@ -231,7 +231,7 @@ footer { max-width: 1180px; margin: 26px auto 40px; padding-inline: 20px; color:
   .topo nav a { padding: 9px 11px; }
   .placar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .painel, #volatilidade { grid-column: 1 / -1; }
-  .dupla, #bata-o-cdi .texto { grid-template-columns: minmax(0, 1fr); }
+  .dupla, #chamada-de-margem .texto { grid-template-columns: minmax(0, 1fr); }
   .dupla > :last-child:not(table) { padding: 0 13px 13px; }
   #achado { flex-basis: 100%; margin-left: 0; }
   .calor { width: calc(100% - 6px); margin-inline: 3px; border-spacing: 3px; font-size: 13px; }

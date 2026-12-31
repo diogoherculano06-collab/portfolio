@@ -8,7 +8,7 @@ Site com meus projetos de finanças, risco e econometria, montado como um home b
 
 - Gráfico de velas com 62 trimestres da história, de 1929 a 2026, em bolsa, dólar, ouro e petróleo, comparados com o CDI da época.
 - Mapa de calor com o retorno de cinco classes em oito crises.
-- Um painel por projeto: [Bata o CDI](https://github.com/diogoherculano06-collab/bata-o-cdi), momentum na B3, volatilidade e risco, [flashcards](https://github.com/diogoherculano06-collab/flashcards-ib), estrutura de capital e clone de multimercado.
+- Um painel por projeto: [Chamada de Margem](https://github.com/diogoherculano06-collab/chamada-de-margem), momentum na B3, volatilidade e risco, [flashcards](https://github.com/diogoherculano06-collab/flashcards-ib), estrutura de capital e clone de multimercado.
 
 ## Arquivos
 
@@ -21,7 +21,7 @@ Site com meus projetos de finanças, risco e econometria, montado como um home b
 
 ## Dados
 
-Os retornos são os do jogo Bata o CDI: Banco Central (CDI, dólar e Ibovespa até agosto de 2019), Mais Retorno (Ibovespa depois disso e IMA-B), Banco Mundial (ouro), EIA (petróleo Brent) e Robert Shiller (S&P 500, usado como bolsa em 1929, 1973 e 1987). Ouro e petróleo são médias mensais convertidas para reais.
+Os retornos são os do jogo Chamada de Margem: Banco Central (CDI, dólar e Ibovespa até agosto de 2019), Mais Retorno (Ibovespa depois disso e IMA-B), Banco Mundial (ouro), EIA (petróleo Brent) e Robert Shiller (S&P 500, usado como bolsa em 1929, 1973 e 1987). Ouro e petróleo são médias mensais convertidas para reais.
 
 As fontes Archivo e JetBrains Mono têm licença SIL Open Font.
 
