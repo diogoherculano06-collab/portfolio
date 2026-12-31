@@ -39,7 +39,16 @@ document.documentElement.classList.add('pronto');
 mostraAba();
 addEventListener('popstate', mostraAba);
 addEventListener('hashchange', mostraAba);
+
+let transicao;
 document.addEventListener('click', evento => {
+  // A animação cobre a página. Um clique no meio dela a encerra e vale para o que está embaixo.
+  if (transicao && evento.target === document.documentElement) {
+    transicao.skipTransition();
+    transicao.finished.then(() =>
+      document.elementFromPoint(evento.clientX, evento.clientY)?.closest('a, button, label')?.click());
+    return;
+  }
   const link = evento.target.closest('a[href^="#"]');
   if (!link || evento.ctrlKey || evento.metaKey || evento.shiftKey || evento.altKey) return;
   evento.preventDefault();
@@ -55,12 +64,15 @@ document.addEventListener('click', evento => {
   const peca = $(`.peca a[href="#${sai === 'inicio' ? entra : sai}"]`)?.closest('.peca');
   const nomeia = nome => { if (peca) peca.style.viewTransitionName = nome; };
   if (sai === 'inicio') nomeia('aba');
-  const transicao = document.startViewTransition(() => {
+  const esta = transicao = document.startViewTransition(() => {
     troca();
     nomeia(entra === 'inicio' ? 'aba' : '');
   });
-  transicao.ready.catch(() => {});
-  transicao.finished.finally(() => nomeia(''));
+  esta.ready.catch(() => {});
+  esta.finished.finally(() => {
+    nomeia('');
+    if (transicao === esta) transicao = null;
+  });
 });
 
 // ---------- fita e relógio
