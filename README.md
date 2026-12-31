@@ -2,21 +2,22 @@
 
 Site com meus projetos de finanças, risco e econometria, montado como um home broker: **[diogo-domingos.vercel.app](https://diogo-domingos.vercel.app)**. É uma página estática, sem etapa de build.
 
-![Janela do site com a lista de projetos e o gráfico de velas](img/previa.jpg)
+![Entrada do site, com um mapa de projetos que abre cada um em sua aba](img/previa.jpg)
 
 ## O que tem
 
+- Entrada enxuta, com um mapa de projetos. Cada projeto abre em uma aba com endereço próprio, como [`#momentum`](https://diogo-domingos.vercel.app/#momentum).
 - Gráfico de velas com 62 trimestres da história, de 1929 a 2026, em bolsa, dólar, ouro e petróleo, comparados com o CDI da época.
 - Mapa de calor com o retorno de cinco classes em oito crises.
-- Um painel por projeto: [Chamada de Margem](https://github.com/diogoherculano06-collab/chamada-de-margem), momentum na B3, volatilidade e risco, [flashcards](https://github.com/diogoherculano06-collab/flashcards-ib), estrutura de capital e clone de multimercado.
+- Uma aba por projeto: [Chamada de Margem](https://github.com/diogoherculano06-collab/chamada-de-margem), momentum na B3, volatilidade e risco, [flashcards](https://github.com/diogoherculano06-collab/flashcards-ib), estrutura de capital e clone de multimercado.
 
 ## Arquivos
 
 | Arquivo | Conteúdo |
 |---|---|
 | `index.html` | Todo o texto, inclusive o mapa de calor e a fita |
-| `estilo.css` | Visual, claro na mesa e escuro na janela |
-| `painel.js` | Gráfico de velas, fita, relógio, cartões e boleta |
+| `estilo.css` | Visual do terminal, que ocupa a tela inteira do celular ao monitor grande |
+| `painel.js` | Troca de abas, gráfico de velas, fita, relógio, cartões e boleta |
 | `velas.json` | Retornos mensais de cada trimestre, um evento por linha |
 
 ## Dados
