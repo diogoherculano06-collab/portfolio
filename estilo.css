@@ -102,7 +102,7 @@ html:not(.pronto) body:not(:has(main :target)) #inicio { display: grid; }
 .peca .etiqueta { color: var(--cor); font-weight: 600; }
 .peca .codigo { color: inherit; }
 .peca > a { margin-top: 0.55rem; font-size: 1.35rem; font-weight: 800; line-height: 1.12; text-decoration: none; text-wrap: balance; }
-.peca > a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.peca > a::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: 0.5rem; }
 .peca > a:focus-visible { outline: 0; }
 .peca > a + p { margin-top: 0.35rem; color: #d3dee2; line-height: 1.35; }
 @container (max-width: 12rem) { .peca > a { font-size: 1.15rem; font-stretch: 100%; } }
