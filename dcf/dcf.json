@@ -1,0 +1,399 @@
+{
+ "dataBase": "2026-12-31",
+ "preco": 9.95,
+ "dataPreco": "30/12/2026",
+ "wacc": 0.165933,
+ "ponte": 3498.081,
+ "acoes": 258.246572,
+ "ajuste": [
+  1.006613,
+  1.013756,
+  1.014244,
+  1.014244,
+  1.014244,
+  1.014244,
+  1.014244,
+  1.014244,
+  1.014244,
+  1.014244
+ ],
+ "ajusteTerminal": 1.014244,
+ "depreciacao": 0.87,
+ "anos": [
+  2027,
+  2028,
+  2029,
+  2030,
+  2031,
+  2032,
+  2033,
+  2034,
+  2035,
+  2036
+ ],
+ "cenarios": {
+  "pessimista": {
+   "g": 0.035,
+   "valor": 0.9835,
+   "firma": 3752.06,
+   "anos": [
+    {
+     "receita": 5687.863176,
+     "margem": 0.205201,
+     "sobra": 0.725156,
+     "operacao": -110.484782,
+     "investimento": -469.248712,
+     "giro": -35.925063,
+     "depreciacao": -475.866391,
+     "aliquota": 0.0575,
+     "saldo": 585
+    },
+    {
+     "receita": 5837.799083,
+     "margem": 0.196892,
+     "sobra": 0.723624,
+     "operacao": -112.733313,
+     "investimento": -475.780625,
+     "giro": -32.584112,
+     "depreciacao": -475.082088,
+     "aliquota": 0.0575,
+     "saldo": 620.925063
+    },
+    {
+     "receita": 6032.043055,
+     "margem": 0.19782,
+     "sobra": 0.724799,
+     "operacao": -112.627684,
+     "investimento": -488.595487,
+     "giro": -34.31129,
+     "depreciacao": -476.744885,
+     "aliquota": 0.0575,
+     "saldo": 653.509175
+    },
+    {
+     "receita": 6220.044133,
+     "margem": 0.199075,
+     "sobra": 0.725514,
+     "operacao": -110.604643,
+     "investimento": -500.713553,
+     "giro": -30.076295,
+     "depreciacao": -480.935739,
+     "aliquota": 0.0575,
+     "saldo": 687.820465
+    },
+    {
+     "receita": 6422.558931,
+     "margem": 0.201621,
+     "sobra": 0.727116,
+     "operacao": -107.698779,
+     "investimento": -513.804714,
+     "giro": -27.833693,
+     "depreciacao": -487.095414,
+     "aliquota": 0.0575,
+     "saldo": 717.89676
+    },
+    {
+     "receita": 6643.619324,
+     "margem": 0.200683,
+     "sobra": 0.725357,
+     "operacao": -109.185211,
+     "investimento": -531.489546,
+     "giro": -25.667568,
+     "depreciacao": -495.414515,
+     "aliquota": 0.0575,
+     "saldo": 745.730454
+    },
+    {
+     "receita": 6894.726135,
+     "margem": 0.192069,
+     "sobra": 0.715843,
+     "operacao": -112.234681,
+     "investimento": -551.578091,
+     "giro": -29.156291,
+     "depreciacao": -506.206432,
+     "aliquota": 0.0575,
+     "saldo": 771.398022
+    },
+    {
+     "receita": 7167.540474,
+     "margem": 0.193089,
+     "sobra": 0.716173,
+     "operacao": -116.511736,
+     "investimento": -573.403238,
+     "giro": -31.676776,
+     "depreciacao": -519.376943,
+     "aliquota": 0.0575,
+     "saldo": 800.554312
+    },
+    {
+     "receita": 7453.491032,
+     "margem": 0.194212,
+     "sobra": 0.716547,
+     "operacao": -121.299485,
+     "investimento": -596.279283,
+     "giro": -33.202037,
+     "depreciacao": -534.695593,
+     "aliquota": 0.225,
+     "saldo": 832.231088
+    },
+    {
+     "receita": 7749.323566,
+     "margem": 0.19524,
+     "sobra": 0.716889,
+     "operacao": -126.279031,
+     "investimento": -619.945885,
+     "giro": -34.349444,
+     "depreciacao": -551.875169,
+     "aliquota": 0.225,
+     "saldo": 865.433125
+    }
+   ],
+   "terminal": {
+    "investimento": 0.08,
+    "saldo": 0.116111
+   }
+  },
+  "base": {
+   "g": 0.04,
+   "valor": 7.7548,
+   "firma": 5500.74,
+   "anos": [
+    {
+     "receita": 5780.325989,
+     "margem": 0.21846,
+     "sobra": 0.731801,
+     "operacao": -107.55561,
+     "investimento": -468.206405,
+     "giro": -29.962459,
+     "depreciacao": -475.744441,
+     "aliquota": 0.055,
+     "saldo": 585
+    },
+    {
+     "receita": 6026.941932,
+     "margem": 0.216383,
+     "sobra": 0.732657,
+     "operacao": -107.042353,
+     "investimento": -482.155355,
+     "giro": -26.237196,
+     "depreciacao": -475.612568,
+     "aliquota": 0.055,
+     "saldo": 614.962459
+    },
+    {
+     "receita": 6310.655132,
+     "margem": 0.219653,
+     "sobra": 0.73462,
+     "operacao": -108.334407,
+     "investimento": -504.852411,
+     "giro": -30.183932,
+     "depreciacao": -479.799135,
+     "aliquota": 0.055,
+     "saldo": 641.199656
+    },
+    {
+     "receita": 6576.625223,
+     "margem": 0.222117,
+     "sobra": 0.736162,
+     "operacao": -107.824929,
+     "investimento": -526.130018,
+     "giro": -28.296262,
+     "depreciacao": -488.151082,
+     "aliquota": 0.055,
+     "saldo": 671.383588
+    },
+    {
+     "receita": 6842.730152,
+     "margem": 0.22624,
+     "sobra": 0.738954,
+     "operacao": -105.827772,
+     "investimento": -547.418412,
+     "giro": -28.310608,
+     "depreciacao": -499.528895,
+     "aliquota": 0.055,
+     "saldo": 699.67985
+    },
+    {
+     "receita": 7119.577692,
+     "margem": 0.226243,
+     "sobra": 0.737841,
+     "operacao": -108.547008,
+     "investimento": -569.566215,
+     "giro": -29.453502,
+     "depreciacao": -513.326335,
+     "aliquota": 0.055,
+     "saldo": 727.990458
+    },
+    {
+     "receita": 7416.632554,
+     "margem": 0.221149,
+     "sobra": 0.731322,
+     "operacao": -112.201683,
+     "investimento": -593.330604,
+     "giro": -31.603337,
+     "depreciacao": -529.266901,
+     "aliquota": 0.055,
+     "saldo": 757.44396
+    },
+    {
+     "receita": 7731.960822,
+     "margem": 0.222937,
+     "sobra": 0.731554,
+     "operacao": -116.756019,
+     "investimento": -618.556866,
+     "giro": -33.547424,
+     "depreciacao": -547.20928,
+     "aliquota": 0.055,
+     "saldo": 789.047297
+    },
+    {
+     "receita": 8056.894135,
+     "margem": 0.224519,
+     "sobra": 0.731741,
+     "operacao": -121.493445,
+     "investimento": -644.551531,
+     "giro": -34.569294,
+     "depreciacao": -566.945991,
+     "aliquota": 0.12,
+     "saldo": 822.594721
+    },
+    {
+     "receita": 8392.511901,
+     "margem": 0.225948,
+     "sobra": 0.731897,
+     "operacao": -126.422547,
+     "investimento": -671.400952,
+     "giro": -35.706001,
+     "depreciacao": -588.247069,
+     "aliquota": 0.12,
+     "saldo": 857.164015
+    }
+   ],
+   "terminal": {
+    "investimento": 0.08,
+    "saldo": 0.106389
+   }
+  },
+  "otimista": {
+   "g": 0.045,
+   "valor": 17.4808,
+   "firma": 8012.43,
+   "anos": [
+    {
+     "receita": 5867.363168,
+     "margem": 0.229457,
+     "sobra": 0.736088,
+     "operacao": -106.396938,
+     "investimento": -472.322735,
+     "giro": -31.073133,
+     "depreciacao": -476.226052,
+     "aliquota": 0.055,
+     "saldo": 585
+    },
+    {
+     "receita": 6217.466597,
+     "margem": 0.237055,
+     "sobra": 0.740426,
+     "operacao": -104.898602,
+     "investimento": -491.179861,
+     "giro": -32.443175,
+     "depreciacao": -477.518959,
+     "aliquota": 0.055,
+     "saldo": 616.073133
+    },
+    {
+     "receita": 6610.981415,
+     "margem": 0.246975,
+     "sobra": 0.744048,
+     "operacao": -105.651452,
+     "investimento": -515.65655,
+     "giro": -36.454822,
+     "depreciacao": -483.579383,
+     "aliquota": 0.055,
+     "saldo": 648.516308
+    },
+    {
+     "receita": 6983.60296,
+     "margem": 0.254068,
+     "sobra": 0.746363,
+     "operacao": -105.540469,
+     "investimento": -537.737428,
+     "giro": -33.758008,
+     "depreciacao": -493.668903,
+     "aliquota": 0.055,
+     "saldo": 684.97113
+    },
+    {
+     "receita": 7351.998396,
+     "margem": 0.259841,
+     "sobra": 0.748164,
+     "operacao": -105.003438,
+     "investimento": -558.751878,
+     "giro": -32.808476,
+     "depreciacao": -506.439628,
+     "aliquota": 0.055,
+     "saldo": 718.729138
+    },
+    {
+     "receita": 7721.975353,
+     "margem": 0.262524,
+     "sobra": 0.747796,
+     "operacao": -109.235124,
+     "investimento": -583.009139,
+     "giro": -37.819867,
+     "depreciacao": -521.518794,
+     "aliquota": 0.055,
+     "saldo": 751.537614
+    },
+    {
+     "receita": 8095.651295,
+     "margem": 0.261518,
+     "sobra": 0.744462,
+     "operacao": -113.251461,
+     "investimento": -607.173847,
+     "giro": -38.197985,
+     "depreciacao": -538.734806,
+     "aliquota": 0.055,
+     "saldo": 789.357481
+    },
+    {
+     "receita": 8480.872429,
+     "margem": 0.26354,
+     "sobra": 0.744456,
+     "operacao": -117.667517,
+     "investimento": -636.065432,
+     "giro": -39.37816,
+     "depreciacao": -558.129857,
+     "aliquota": 0.055,
+     "saldo": 827.555466
+    },
+    {
+     "receita": 8875.818176,
+     "margem": 0.265206,
+     "sobra": 0.744405,
+     "operacao": -122.185693,
+     "investimento": -665.686363,
+     "giro": -40.372232,
+     "depreciacao": -579.832431,
+     "aliquota": 0.0875,
+     "saldo": 866.933626
+    },
+    {
+     "receita": 9283.607211,
+     "margem": 0.266653,
+     "sobra": 0.744339,
+     "operacao": -126.890149,
+     "investimento": -696.270541,
+     "giro": -41.685101,
+     "depreciacao": -603.5006,
+     "aliquota": 0.0875,
+     "saldo": 907.305858
+    }
+   ],
+   "terminal": {
+    "investimento": 0.075,
+    "saldo": 0.102222
+   }
+  }
+ }
+}

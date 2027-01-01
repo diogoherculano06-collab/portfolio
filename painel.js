@@ -226,3 +226,113 @@ $('.velas').addEventListener('pointermove', segue);
 $('.velas').addEventListener('pointerdown', segue);
 new ResizeObserver(desenha).observe(grafico);
 atualiza();
+
+// ---------- DCF da YDUQS: a conta do Excel refeita no navegador
+
+const dcf = await fetch('dcf/dcf.json').then(resposta => resposta.json());
+const pt = (x, casas = 0) => `${x < 0 ? '−' : ''}${Math.abs(x).toLocaleString('pt-BR', { minimumFractionDigits: casas, maximumFractionDigits: casas })}`;
+const botoes = Object.fromEntries(['wacc', 'g', 'margem', 'preco'].map(nome => [nome, $(`#c-${nome}`)]));
+const cenario = () => dcf.cenarios[$('[name="cenario"]:checked').value];
+
+function avalia(c, [taxa, g, margemExtra, reajuste]) {
+  const fator = i => (1 + reajuste) ** (i + 1);
+  // Com mensalidade maior, o custo fica parado: de cada real a mais, só a "sobra" vira resultado.
+  const margens = c.anos.map((a, i) => (a.margem + margemExtra) / fator(i) + a.sobra * (1 - 1 / fator(i)));
+  const caixaLivre = (a, margem, f) => {
+    const operacao = a.receita * margem + a.operacao;
+    const lucro = operacao * f + a.depreciacao + (f - 1) * a.investimento * dcf.depreciacao;
+    return (operacao + a.investimento + a.giro) * f - a.aliquota * Math.max(lucro, 0) - a.saldo * (f - f / (1 + reajuste));
+  };
+  const anos = c.anos.map((a, i) => {
+    const noAno = caixaLivre(a, margens[i], fator(i));
+    return { noAno, hoje: noAno / dcf.ajuste[i] / (1 + taxa) ** (i + 0.5) };
+  });
+  const fim = c.anos[9];
+  const receita = fim.receita * (1 + g);
+  const investimento = -c.terminal.investimento * receita;
+  const seguinte = {
+    receita,
+    operacao: receita * fim.operacao / fim.receita,
+    investimento,
+    giro: -g / (1 + g) * receita * c.terminal.saldo,
+    depreciacao: investimento * dcf.depreciacao,
+    aliquota: fim.aliquota,
+    saldo: 0,
+  };
+  const margemFinal = (margens[7] + margens[8] + margens[9]) / 3;
+  const depois = caixaLivre(seguinte, margemFinal, fator(9)) / (taxa - g) / dcf.ajusteTerminal / (1 + taxa) ** 9.5;
+  const ate2036 = anos.reduce((soma, a) => soma + a.hoje, 0);
+  const firma = ate2036 + depois;
+  return { anos, ate2036, depois, firma, acoes: firma - dcf.ponte, porAcao: (firma - dcf.ponte) / dcf.acoes };
+}
+
+function mostraConta() {
+  const v = avalia(cenario(), Object.values(botoes).map(b => +b.value / 100));
+  $('#s-wacc').textContent = `${pt(+botoes.wacc.value, 1)}%`;
+  $('#s-g').textContent = `${pt(+botoes.g.value, 1)}%`;
+  $('#s-margem').textContent = `${+botoes.margem.value > 0 ? '+' : ''}${pt(+botoes.margem.value, 1)} p.p.`;
+  $('#s-preco').textContent = `${+botoes.preco.value > 0 ? '+' : ''}${pt(+botoes.preco.value, 1)} p.p.`;
+  $('#valor-acao').textContent = `R$ ${pt(Math.max(0, v.porAcao), 2)}`;
+  $('#contra-preco').textContent = v.acoes > 0
+    ? `Preço em ${dcf.dataPreco}: R$ ${pt(dcf.preco, 2)}`
+    : `A dívida passa do valor da firma (a conta dá R$ ${pt(v.porAcao, 2)})`;
+  const total = Math.max(v.firma, dcf.ponte);
+  // As cores ficam em escala; os nomes correm por cima e nunca quebram, mesmo quando o pedaço é fino.
+  const barra = partes => {
+    const fatia = valor => `--w: ${(valor / total * 100).toFixed(2)}%`;
+    return `<i>${partes.map(([classe, valor]) => `<u class="${classe}" style="${fatia(Math.max(0, valor))}"></u>`).join('')}</i>`
+      + partes.map(([, valor, nome]) => `<span style="${fatia(Math.max(0, valor))}"><b>${pt(valor)}</b>${nome}</span>`).join('');
+  };
+  $('#lado-firma').innerHTML = barra(v.ate2036 > 0 && v.depois > 0
+    ? [['', v.ate2036, 'Caixa de 2027 a 2036'], ['depois', v.depois, 'Caixa depois de 2036']]
+    : [['', v.firma, 'Valor da firma']]);
+  $('#lado-dono').innerHTML = barra(v.acoes > 0
+    ? [['divida', dcf.ponte, 'Dívida e obrigações'], ['dono', v.acoes, 'Sobra para as ações']]
+    : v.firma > 0
+      ? [['divida', v.firma, 'Dívida coberta'], ['falta', -v.acoes, 'Falta']]
+      : [['falta', dcf.ponte, 'Dívida e obrigações, sem cobertura']]);
+  desenhaFluxos(v);
+}
+
+function desenhaFluxos(v) {
+  const tela = $('#fluxos');
+  const L = tela.clientWidth;
+  const A = tela.clientHeight;
+  if (!L || !A) return;
+  const u = unidade();
+  const letra = (L < 420 ? 10 : L < 620 ? 12 : 14) * u;
+  const barras = [...v.anos.map((a, i) => ({ ...a, nome: L < 620 ? `${dcf.anos[i]}`.slice(2) : dcf.anos[i] })), { hoje: v.depois, noAno: null, nome: 'depois' }];
+  const valores = barras.flatMap(b => [b.hoje, b.noAno ?? 0]);
+  const teto = Math.max(1, ...valores);
+  const piso = Math.min(0, ...valores);
+  const topo = letra * 1.7;
+  const base = A - letra * (piso < 0 ? 3.1 : 1.9);
+  const y = x => topo + (teto - x) / (teto - piso) * (base - topo);
+  const passo = L / barras.length;
+  const largura = passo * 0.66;
+  let s = `<path d="M0 ${y(0).toFixed(1)}H${L}" stroke="#48606c"/>`;
+  barras.forEach((b, i) => {
+    const x = i * passo + (passo - largura) / 2;
+    const caixa = (valor, extra) => `<rect x="${x.toFixed(1)}" y="${Math.min(y(0), y(valor)).toFixed(1)}" width="${largura.toFixed(1)}" height="${Math.max(1, Math.abs(y(valor) - y(0))).toFixed(1)}" rx="2" ${extra}/>`;
+    if (b.noAno !== null) s += caixa(b.noAno, 'fill="none" stroke="#6f838d" stroke-width="1.3"');
+    s += caixa(b.hoje, `fill="var(${b.noAno === null ? '--amarelo' : b.hoje < 0 ? '--vermelho' : '--azul'})"`);
+    const alto = b.noAno === null ? b.hoje : b.noAno;
+    s += `<text x="${(x + largura / 2).toFixed(1)}" y="${(alto < 0 ? y(alto) + letra : y(alto) - letra * 0.45).toFixed(1)}" fill="var(--tinta)" font-size="${letra}" font-weight="600" text-anchor="middle">${pt(alto)}</text>`;
+    s += `<text x="${(x + largura / 2).toFixed(1)}" y="${(A - letra * 0.4).toFixed(1)}" fill="var(--apagado)" font-size="${letra}" text-anchor="middle">${b.nome}</text>`;
+  });
+  tela.innerHTML = s;
+}
+
+function voltaAoCenario() {
+  botoes.wacc.value = dcf.wacc * 100;
+  botoes.g.value = cenario().g * 100;
+  botoes.margem.value = 0;
+  botoes.preco.value = 0;
+  mostraConta();
+}
+
+document.querySelectorAll('[name="cenario"]').forEach(radio => radio.addEventListener('change', voltaAoCenario));
+$('#controles').addEventListener('input', mostraConta);
+$('#controles').addEventListener('reset', evento => { evento.preventDefault(); voltaAoCenario(); });
+new ResizeObserver(mostraConta).observe($('#fluxos'));
+voltaAoCenario();

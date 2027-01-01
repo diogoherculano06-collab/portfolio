@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Diogo Domingos</title>
-  <meta name="description" content="Projetos de Diogo Domingos, estudante de Economia na FGV EESP, em um painel no estilo home broker: jogo de mercado, estratégia de momentum, risco, econometria e flashcards.">
+  <meta name="description" content="Projetos de Diogo Domingos, estudante de Economia na FGV EESP, em um painel no estilo home broker: jogo de mercado, valuation da YDUQS, estratégia de momentum, risco, econometria e flashcards.">
   <meta name="author" content="Diogo Domingos">
   <meta name="theme-color" content="#06090b">
   <meta property="og:type" content="website">
@@ -37,6 +37,7 @@
 <nav class="abas" aria-label="Abas">
   <a href="#inicio">Início</a>
   <a href="#chamada-de-margem">Chamada de Margem</a>
+  <a href="#dcf-yduqs">DCF da YDUQS</a>
   <a href="#momentum">Momentum na B3</a>
   <a href="#volatilidade">Volatilidade e risco</a>
   <a href="#flashcards">Flashcards</a>
@@ -55,6 +56,12 @@
         <a href="#chamada-de-margem">Chamada de Margem</a>
         <p>Jogo de home broker com crises de verdade</p>
         <svg class="mini" viewBox="0 0 620 200" preserveAspectRatio="none" aria-hidden="true"><path class="baixa" d="M2 118.6h6V182.4h-6zM4.6 118.6h.8V187.7h-.8z"/><path class="baixa" d="M12 118.6h6V143.8h-6zM14.6 118.6h.8V146.2h-.8z"/><path class="baixa" d="M22 118.6h6V167.8h-6zM24.6 118.6h.8V167.8h-.8z"/><path class="alta" d="M32 15.0h6V118.6h-6zM34.6 15.0h.8V118.6h-.8z"/><path class="baixa" d="M42 118.6h6V182.3h-6zM44.6 118.6h.8V182.3h-.8z"/><path class="baixa" d="M52 118.6h6V179.5h-6zM54.6 118.6h.8V179.5h-.8z"/><path class="baixa" d="M62 118.6h6V187.6h-6zM64.6 118.6h.8V198.4h-.8z"/><path class="alta" d="M72 2.3h6V118.6h-6zM74.6 2.3h.8V118.6h-.8z"/><path class="alta" d="M82 9.9h6V118.6h-6zM84.6 9.9h.8V118.6h-.8z"/><path class="baixa" d="M92 118.6h6V165.8h-6zM94.6 118.6h.8V165.8h-.8z"/><path class="baixa" d="M102 118.6h6V134.4h-6zM104.6 118.6h.8V134.4h-.8z"/><path class="baixa" d="M112 118.6h6V153.7h-6zM114.6 118.6h.8V164.4h-.8z"/><path class="baixa" d="M122 118.6h6V164.2h-6zM124.6 118.6h.8V164.2h-.8z"/><path class="alta" d="M132 56.7h6V118.6h-6zM134.6 56.7h.8V118.6h-.8z"/><path class="alta" d="M142 53.1h6V118.6h-6zM144.6 53.1h.8V118.6h-.8z"/><path class="baixa" d="M152 118.6h6V130.4h-6zM154.6 118.6h.8V132.0h-.8z"/><path class="alta" d="M162 86.5h6V118.6h-6zM164.6 75.7h.8V118.6h-.8z"/><path class="alta" d="M172 91.5h6V118.6h-6zM174.6 87.6h.8V118.6h-.8z"/><path class="baixa" d="M182 118.6h6V135.1h-6zM184.6 118.6h.8V137.8h-.8z"/><path class="alta" d="M192 77.2h6V118.6h-6zM194.6 77.2h.8V118.6h-.8z"/><path class="alta" d="M202 89.7h6V118.6h-6zM204.6 89.7h.8V126.6h-.8z"/><path class="baixa" d="M212 118.6h6V165.6h-6zM214.6 118.6h.8V165.6h-.8z"/><path class="baixa" d="M222 118.6h6V187.8h-6zM224.6 118.6h.8V187.8h-.8z"/><path class="alta" d="M232 39.3h6V118.6h-6zM234.6 39.3h.8V118.6h-.8z"/><path class="alta" d="M242 81.0h6V118.6h-6zM244.6 81.0h.8V118.6h-.8z"/><path class="baixa" d="M252 118.6h6V145.7h-6zM254.6 118.6h.8V145.7h-.8z"/><path class="alta" d="M262 110.7h6V118.6h-6zM264.6 101.5h.8V118.6h-.8z"/><path class="baixa" d="M272 118.6h6V151.2h-6zM274.6 118.6h.8V151.2h-.8z"/><path class="baixa" d="M282 118.6h6V153.3h-6zM284.6 118.6h.8V153.3h-.8z"/><path class="alta" d="M292 117.2h6V118.6h-6zM294.6 111.2h.8V118.6h-.8z"/><path class="baixa" d="M302 118.6h6V146.3h-6zM304.6 118.6h.8V149.1h-.8z"/><path class="baixa" d="M312 118.6h6V121.8h-6zM314.6 111.2h.8V121.8h-.8z"/><path class="baixa" d="M322 118.6h6V123.0h-6zM324.6 98.9h.8V124.8h-.8z"/><path class="baixa" d="M332 118.6h6V147.1h-6zM334.6 118.3h.8V147.1h-.8z"/><path class="baixa" d="M342 118.6h6V149.1h-6zM344.6 118.6h.8V149.1h-.8z"/><path class="baixa" d="M352 118.6h6V142.7h-6zM354.6 118.6h.8V142.7h-.8z"/><path class="alta" d="M362 51.2h6V118.6h-6zM364.6 51.2h.8V118.6h-.8z"/><path class="alta" d="M372 112.2h6V118.6h-6zM374.6 96.0h.8V118.6h-.8z"/><path class="alta" d="M382 117.0h6V118.6h-6zM384.6 117.0h.8V126.9h-.8z"/><path class="alta" d="M392 81.1h6V118.6h-6zM394.6 81.1h.8V118.6h-.8z"/><path class="baixa" d="M402 118.6h6V134.8h-6zM404.6 118.6h.8V149.9h-.8z"/><path class="alta" d="M412 96.9h6V118.6h-6zM414.6 92.8h.8V118.6h-.8z"/><path class="alta" d="M422 106.9h6V118.6h-6zM424.6 106.9h.8V118.6h-.8z"/><path class="alta" d="M432 97.6h6V118.6h-6zM434.6 97.6h.8V118.6h-.8z"/><path class="baixa" d="M442 118.6h6V177.6h-6zM444.6 118.6h.8V190.9h-.8z"/><path class="baixa" d="M452 118.6h6V136.2h-6zM454.6 118.6h.8V136.2h-.8z"/><path class="alta" d="M462 73.3h6V118.6h-6zM464.6 64.8h.8V118.6h-.8z"/><path class="alta" d="M472 89.0h6V118.6h-6zM474.6 89.0h.8V118.6h-.8z"/><path class="baixa" d="M482 118.6h6V148.9h-6zM484.6 118.6h.8V148.9h-.8z"/><path class="alta" d="M492 89.4h6V118.6h-6zM494.6 89.4h.8V118.6h-.8z"/><path class="baixa" d="M502 118.6h6V154.7h-6zM504.6 118.6h.8V154.7h-.8z"/><path class="alta" d="M512 93.5h6V118.6h-6zM514.6 93.5h.8V118.6h-.8z"/><path class="baixa" d="M522 118.6h6V133.1h-6zM524.6 111.8h.8V133.1h-.8z"/><path class="baixa" d="M532 118.6h6V133.2h-6zM534.6 118.6h.8V133.2h-.8z"/><path class="alta" d="M542 92.6h6V118.6h-6zM544.6 81.1h.8V118.6h-.8z"/><path class="baixa" d="M552 118.6h6V125.2h-6zM554.6 118.6h.8V128.1h-.8z"/><path class="baixa" d="M562 118.6h6V136.3h-6zM564.6 118.6h.8V136.3h-.8z"/><path class="alta" d="M572 105.3h6V118.6h-6zM574.6 105.3h.8V118.6h-.8z"/><path class="alta" d="M582 93.7h6V118.6h-6zM584.6 93.7h.8V118.6h-.8z"/><path class="alta" d="M592 75.7h6V118.6h-6zM594.6 75.7h.8V118.6h-.8z"/><path class="baixa" d="M602 118.6h6V134.7h-6zM604.6 118.6h.8V134.7h-.8z"/><path class="alta" d="M612 117.6h6V118.6h-6zM614.6 108.5h.8V129.4h-.8z"/></svg>
+      </li>
+      <li class="peca concluido">
+        <p class="etiqueta"><span class="codigo">YDUQ3</span><span>Concluído</span></p>
+        <a href="#dcf-yduqs">Quanto vale a YDUQS</a>
+        <p>DCF completo em Excel, que você mexe aqui mesmo</p>
+        <div class="mini mini-faixas" aria-hidden="true"><i style="--a: 5.0%; --b: 89.3%"></i><i style="--a: 29.0%; --b: 50.4%"></i><i style="--a: 27.1%; --b: 73.8%"></i><b style="--p: 50.8%"></b></div>
       </li>
       <li class="peca concluido">
         <p class="etiqueta"><span class="codigo">WMLB3</span><span>Concluído</span></p>
@@ -138,6 +145,49 @@
         </table>
         <p class="fonte">Retorno no trimestre, em %, em oito das crises do jogo. Ouro e petróleo em reais, por média mensal.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="aba projeto" id="dcf-yduqs" aria-labelledby="t-dcf" tabindex="-1">
+    <article class="painel ficha">
+      <p class="etiqueta"><span class="codigo">YDUQ3</span><span class="tag azul">Concluído</span></p>
+      <h2 id="t-dcf">Quanto vale a YDUQS</h2>
+      <p class="lead">O preço de tela fica entre o valor da empresa sozinha e o que a fusão com a Afya implica.</p>
+      <p>Modelo de três demonstrações com fórmulas abertas. Dívida e obrigações levam quase dois terços do valor da firma, e por isso a ação reage tanto à mensalidade.</p>
+      <dl class="numeros">
+        <div><dt>Pessimista a otimista</dt><dd>R$ 0,98 a 17,48</dd></div>
+        <div><dt>Pela fusão</dt><dd>R$ 11,16</dd></div>
+      </dl>
+      <p class="acoes"><a class="botao azul" href="dcf/YDUQ3-modelo.xlsx" download>Baixar o Excel</a><a class="botao" href="dcf/YDUQ3-relatorio.pdf">Ler o relatório</a></p>
+      <p class="fonte">Data-base: 31/12/2026. Fontes: YDUQS, Tesouro Nacional, Banco Central e Damodaran.</p>
+    </article>
+    <div class="painel visual" id="dcf">
+      <div class="barra">
+        <div class="vistas" role="radiogroup" aria-label="Cenário">
+          <label><input type="radio" name="cenario" value="pessimista">Pessimista</label>
+          <label><input type="radio" name="cenario" value="base" checked>Base</label>
+          <label><input type="radio" name="cenario" value="otimista">Otimista</label>
+        </div>
+        <em>Mexa nos controles e a conta é refeita</em>
+      </div>
+      <div class="conta" aria-live="polite">
+        <p class="resultado"><span>Valor por ação</span><b id="valor-acao">R$ 7,75</b><span id="contra-preco">Preço em 30/12/2026: R$ 9,95</span></p>
+        <div class="balanca">
+          <p id="lado-firma"></p>
+          <p id="lado-dono"></p>
+        </div>
+      </div>
+      <figure class="fluxos">
+        <figcaption>Caixa livre por ano, em R$ milhões<span><i class="cheio"></i>valor hoje<i class="vazado"></i>valor no ano</span></figcaption>
+        <svg id="fluxos" aria-hidden="true"></svg>
+      </figure>
+      <form class="controles" id="controles">
+        <label><span>Taxa de desconto</span><output id="s-wacc"></output><input type="range" id="c-wacc" min="12" max="22" step="any"></label>
+        <label><span>Crescimento após 2036</span><output id="s-g"></output><input type="range" id="c-g" min="2" max="6" step="any"></label>
+        <label><span>Ajuste na margem</span><output id="s-margem"></output><input type="range" id="c-margem" min="-5" max="5" step="0.25"></label>
+        <label><span>Mensalidade ao ano</span><output id="s-preco"></output><input type="range" id="c-preco" min="-2" max="2" step="0.1"></label>
+        <button class="botao" type="reset" aria-label="Voltar ao cenário">Voltar<span class="largo"> ao cenário</span></button>
+      </form>
     </div>
   </section>
 
@@ -365,6 +415,6 @@
   </ul></div>
 </div>
 
-<footer><span>Os códigos dos projetos são inventados, e nada aqui é recomendação de investimento.</span><span id="hora"></span></footer>
+<footer><span>YDUQ3 é o código real da YDUQS; os outros são inventados. Nada aqui é recomendação de investimento.</span><span id="hora"></span></footer>
 </body>
 </html>
